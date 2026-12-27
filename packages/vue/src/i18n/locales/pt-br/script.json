@@ -1,0 +1,10 @@
+{
+  "tab": "Script",
+  "scriptOf": "Script de {layer}",
+  "play": "Reproduzir",
+  "addHandlers": "Adicionar manipuladores de jogo",
+  "severalSelected": "Várias camadas selecionadas",
+  "severalSelectedHint": "Selecione uma camada para editar o script dela, ou nenhuma para o da página.",
+  "stopped": "A reprodução parou no script de {layer}: {error}",
+  "showScript": "Mostrar script"
+}

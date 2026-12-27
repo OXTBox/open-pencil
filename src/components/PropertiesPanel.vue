@@ -20,6 +20,7 @@ import DesignCheckPanel from './design-check/DesignCheckPanel.vue'
 import DesignPanel from './DesignPanel.vue'
 import ZoomDropdown from './editor/ZoomDropdown.vue'
 import MotionPanel from './motion/panel/MotionPanel.vue'
+import ScriptPanel from './script/ScriptPanel.vue'
 import AnimatePanel from './slides/animate/AnimatePanel.vue'
 
 const propertiesTabs = tv(propertiesTabsTheme)
@@ -29,6 +30,7 @@ const panels = useMessages('panels')
 const checkMessages = useMessages('design-check')
 const slideMessages = useMessages('slides')
 const motionMessages = useMessages('panels/motion')
+const scriptMessages = useMessages('script')
 const store = useEditorStore()
 
 const tabStyles = propertiesTabs()
@@ -97,6 +99,14 @@ const problemCount = computed(() => {
           <icon-lucide-code :class="tabStyles.icon()" aria-hidden="true" />
           <span :class="tabStyles.label()">{{ panels.code }}</span>
         </TabsTrigger>
+        <TabsTrigger
+          value="script"
+          data-test-id="properties-tab-script"
+          :class="tabStyles.trigger()"
+        >
+          <icon-lucide-scroll-text :class="tabStyles.icon()" aria-hidden="true" />
+          <span :class="tabStyles.label()">{{ scriptMessages.tab }}</span>
+        </TabsTrigger>
         <TabsTrigger value="ai" data-test-id="properties-tab-ai" :class="tabStyles.trigger()">
           <icon-lucide-sparkles :class="tabStyles.icon()" aria-hidden="true" />
           <span :class="tabStyles.label()">{{ panels.ai }}</span>
@@ -156,6 +166,14 @@ const problemCount = computed(() => {
         :hidden="activeTab !== 'code'"
       >
         <CodePanel :active="activeTab === 'code'" />
+      </TabsContent>
+
+      <TabsContent
+        value="script"
+        class="flex min-h-0 flex-1 flex-col"
+        :hidden="activeTab !== 'script'"
+      >
+        <ScriptPanel v-if="activeTab === 'script'" />
       </TabsContent>
 
       <TabsContent

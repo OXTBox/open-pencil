@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "types": ["bun"],
+    "paths": {
+      "#xtalk/*": ["./src/*"],
+      "@open-pencil/scene-graph": ["../scene-graph/src/index.ts"],
+      "@open-pencil/scene-graph/*": ["../scene-graph/src/*"],
+      "#scene-graph/*": ["../scene-graph/src/*"],
+      "@open-pencil/std/*": ["../std/src/*"],
+      "#std/*": ["../std/src/*"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}

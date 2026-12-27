@@ -1,0 +1,10 @@
+{
+  "tab": "脚本",
+  "scriptOf": "{layer} 的脚本",
+  "play": "播放",
+  "addHandlers": "添加游戏处理程序",
+  "severalSelected": "已选择多个图层",
+  "severalSelectedHint": "选择一个图层以编辑其脚本，或取消选择以编辑页面脚本。",
+  "stopped": "播放在 {layer} 的脚本中停止：{error}",
+  "showScript": "显示脚本"
+}

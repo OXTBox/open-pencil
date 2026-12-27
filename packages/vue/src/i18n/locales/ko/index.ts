@@ -43,6 +43,7 @@ import panelsTypography from './panels/typography.json'
 import permission from './permission.json'
 import recovery from './recovery.json'
 import rename from './rename.json'
+import script from './script.json'
 import settings from './settings.json'
 import shapes from './shapes.json'
 import slides from './slides.json'
@@ -98,6 +99,7 @@ export default {
   permission,
   recovery,
   rename,
+  script,
   settings,
   shapes,
   slides,

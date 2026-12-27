@@ -1,0 +1,10 @@
+{
+  "tab": "스크립트",
+  "scriptOf": "{layer}의 스크립트",
+  "play": "재생",
+  "addHandlers": "게임 핸들러 추가",
+  "severalSelected": "여러 레이어가 선택됨",
+  "severalSelectedHint": "레이어 하나를 선택하면 해당 스크립트를, 선택을 해제하면 페이지 스크립트를 편집합니다.",
+  "stopped": "{layer}의 스크립트에서 재생이 중지됨: {error}",
+  "showScript": "스크립트 표시"
+}

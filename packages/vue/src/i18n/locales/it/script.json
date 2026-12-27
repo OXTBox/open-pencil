@@ -1,0 +1,10 @@
+{
+  "tab": "Script",
+  "scriptOf": "Script di {layer}",
+  "play": "Riproduci",
+  "addHandlers": "Aggiungi gestori di gioco",
+  "severalSelected": "Più livelli selezionati",
+  "severalSelectedHint": "Seleziona un livello per modificarne lo script, o nessuno per quello della pagina.",
+  "stopped": "Riproduzione interrotta nello script di {layer}: {error}",
+  "showScript": "Mostra script"
+}

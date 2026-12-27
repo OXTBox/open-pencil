@@ -1,0 +1,10 @@
+{
+  "tab": "Skript",
+  "scriptOf": "Skript von {layer}",
+  "play": "Abspielen",
+  "addHandlers": "Spiel-Handler hinzufügen",
+  "severalSelected": "Mehrere Ebenen ausgewählt",
+  "severalSelectedHint": "Wähle eine Ebene aus, um ihr Skript zu bearbeiten, oder keine für das Skript der Seite.",
+  "stopped": "Wiedergabe im Skript von {layer} gestoppt: {error}",
+  "showScript": "Skript anzeigen"
+}

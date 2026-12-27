@@ -57,6 +57,7 @@
         "@open-pencil/std": "workspace:*",
         "@open-pencil/theme": "workspace:*",
         "@open-pencil/vue": "workspace:*",
+        "@open-pencil/xtalk": "workspace:*",
         "@openrouter/ai-sdk-provider": "^3.1.0",
         "@posthog/core": "1.59.1",
         "@shikijs/langs": "4.6.0",
@@ -1018,6 +1019,18 @@
       "optionalPeers": [
         "@open-pencil/canvaskit",
       ],
+    },
+    "packages/xtalk": {
+      "name": "@open-pencil/xtalk",
+      "version": "0.0.0",
+      "dependencies": {
+        "@open-pencil/scene-graph": "workspace:*",
+        "@open-pencil/std": "workspace:*",
+      },
+      "devDependencies": {
+        "@types/bun": "^1.5.0",
+        "typescript": "npm:@typescript/typescript6@^6.0.2",
+      },
     },
     "tools": {
       "name": "@open-pencil/tools",
@@ -2352,6 +2365,8 @@
     "@open-pencil/vue-types-tools": ["@open-pencil/vue-types-tools@workspace:tools/checks/vue-types"],
 
     "@open-pencil/workflows-tools": ["@open-pencil/workflows-tools@workspace:tools/checks/workflows"],
+
+    "@open-pencil/xtalk": ["@open-pencil/xtalk@workspace:packages/xtalk"],
 
     "@openapi-spec/downgrader": ["@openapi-spec/downgrader@0.8.0", "", { "dependencies": { "@openapi-spec/types": "^0.8.0" } }, "sha512-QPVfSwd1LkhWrstgJbloRzoaiwyVMw6VwcCyV+ObxFBf8L3MDuPR3vvS0lfcn7r6cYrxsW9PDUh4bD6E9UFHhQ=="],
 
