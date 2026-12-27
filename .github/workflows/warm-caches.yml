@@ -5,26 +5,10 @@ name: Warm caches
 # this each one started cold. CI's Rust caches save only here (`save-if` in ci.yml); each job below
 # runs the compiling steps of the CI job that restores its cache, with the same `shared-key`.
 
+# This fork runs only its tests automatically, so this starts by hand alone. Upstream also starts
+# it on pushes to master.
 on:
   workflow_dispatch:
-  push:
-    branches: [master]
-    paths:
-      - 'Cargo.toml'
-      - 'Cargo.lock'
-      - 'rust-toolchain.toml'
-      - 'bun.lock'
-      - 'crates/**'
-      - 'desktop/Cargo.toml'
-      - 'desktop/src/**'
-      - 'packages/*/crate/**'
-      - 'packages/*/release.json'
-      - 'packages/*/scripts/wasm.ts'
-      - 'packages/html-engine/src/exports.ts'
-      - 'tools/release/package-artifacts/**'
-      - '.github/actions/setup/workspace/action.yml'
-      - '.github/workflows/warm-caches.yml'
-      - '.github/workflows/ci.yml'
 
 permissions:
   contents: read

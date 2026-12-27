@@ -40,6 +40,7 @@ import {
 } from '@/app/editor/session/types'
 import { notificationMessages } from '@/app/i18n/notifications'
 import { toast } from '@/app/shell/ui'
+import { bindScriptPlay } from '@/app/xtalk/play'
 import { IS_TAURI } from '@/constants'
 
 export { EDITOR_TOOLS as TOOLS, TOOL_SHORTCUTS } from '@open-pencil/core'
@@ -84,6 +85,7 @@ function buildEditorStore(initialGraph?: SceneGraph) {
   editor.onEditorEvent('graph:replaced', syncDocumentColorSpace)
   const recentPages = createRecentPages(editor)
   const layerThumbnails = new LayerThumbnails(editor)
+  const stopScriptPlay = bindScriptPlay(editor, state)
 
   const preparationEvents = createEditorPreparationEvents()
   const preparationLifecycle = new Map<
@@ -232,6 +234,7 @@ function buildEditorStore(initialGraph?: SceneGraph) {
     // App-specific overrides and additions
     ...modules,
     dispose() {
+      stopScriptPlay()
       stopColorSpaceSync()
       recentPages.dispose()
       layerThumbnails.dispose()

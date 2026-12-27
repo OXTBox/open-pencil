@@ -1,11 +1,9 @@
 name: PR review guidance
 
+# This fork runs only its tests automatically, so this is off: it needs the review or comment event
+# upstream starts it on (`pull_request_review`, `issue_comment`).
 on:
-  pull_request_review:
-    types: [submitted]
-  # Only reads: the job runs the default branch's scripts with read permissions (below).
-  issue_comment: # zizmor: ignore[dangerous-triggers]
-    types: [created, edited]
+  workflow_dispatch:
 
 concurrency:
   group: pr-review-guidance-${{ github.event.pull_request.number || github.event.issue.number }}

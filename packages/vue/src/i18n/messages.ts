@@ -45,6 +45,7 @@ import { typographyPanelMessageDefaults } from '#vue/i18n/messages/panels/typogr
 import { permissionMessageDefaults } from '#vue/i18n/messages/permission'
 import { recoveryMessageDefaults } from '#vue/i18n/messages/recovery'
 import { renameMessageDefaults } from '#vue/i18n/messages/rename'
+import { scriptMessageDefaults } from '#vue/i18n/messages/script'
 import { settingsMessageDefaults } from '#vue/i18n/messages/settings'
 import { shapeMessageDefaults } from '#vue/i18n/messages/shapes'
 import { slideMessageDefaults } from '#vue/i18n/messages/slides'
@@ -104,6 +105,7 @@ export const messageDefaults = {
   permission: permissionMessageDefaults,
   recovery: recoveryMessageDefaults,
   rename: renameMessageDefaults,
+  script: scriptMessageDefaults,
   settings: settingsMessageDefaults,
   shapes: shapeMessageDefaults,
   slides: slideMessageDefaults,

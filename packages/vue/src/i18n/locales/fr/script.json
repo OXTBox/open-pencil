@@ -1,0 +1,10 @@
+{
+  "tab": "Script",
+  "scriptOf": "Script de {layer}",
+  "play": "Lire",
+  "addHandlers": "Ajouter les gestionnaires de jeu",
+  "severalSelected": "Plusieurs calques sélectionnés",
+  "severalSelectedHint": "Sélectionnez un calque pour modifier son script, ou aucun pour celui de la page.",
+  "stopped": "Lecture arrêtée dans le script de {layer} : {error}",
+  "showScript": "Afficher le script"
+}

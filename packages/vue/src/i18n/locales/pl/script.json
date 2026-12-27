@@ -1,0 +1,10 @@
+{
+  "tab": "Skrypt",
+  "scriptOf": "Skrypt warstwy {layer}",
+  "play": "Odtwórz",
+  "addHandlers": "Dodaj procedury gry",
+  "severalSelected": "Zaznaczono kilka warstw",
+  "severalSelectedHint": "Zaznacz jedną warstwę, aby edytować jej skrypt, albo żadnej, aby edytować skrypt strony.",
+  "stopped": "Odtwarzanie zatrzymane w skrypcie warstwy {layer}: {error}",
+  "showScript": "Pokaż skrypt"
+}

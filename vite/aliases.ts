@@ -81,6 +81,8 @@ export function createOpenPencilAliases(rootDir: string, options: { cloud?: bool
       find: /^@open-pencil\/comark\/vue$/,
       replacement: resolve(rootDir, 'packages/comark/src/vue.ts')
     },
+    { find: '#xtalk', replacement: resolve(rootDir, 'packages/xtalk/src') },
+    { find: /^@open-pencil\/xtalk$/, replacement: resolve(rootDir, 'packages/xtalk/src/index.ts') },
     { find: '#emit', replacement: resolve(rootDir, 'packages/emit/src') },
     {
       find: /^@open-pencil\/emit$/,

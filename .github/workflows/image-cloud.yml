@@ -2,23 +2,15 @@ name: Cloud image
 
 # Publishes ghcr.io/open-pencil/cloud, the server with the editor and pages it serves, for each
 # published release, and builds it without publishing when its inputs change in a pull request.
+# This fork runs only its tests automatically, so this starts by hand alone. Upstream also starts
+# it on published releases and pull requests.
 on:
-  release:
-    types: [published]
   workflow_dispatch:
     inputs:
       tag:
         description: Published release tag to rebuild the image for (vX.Y.Z or vX.Y.Z-beta.N).
         required: true
         type: string
-  pull_request:
-    paths:
-      - 'packages/cloud/deploy/Dockerfile'
-      - 'packages/cloud/deploy/Dockerfile.dockerignore'
-      - 'packages/cloud/tsdown.standalone.config.ts'
-      - 'packages/cloud/src/runtime/node/main.ts'
-      - 'packages/cloud/src/runtime/node/commands/**'
-      - '.github/workflows/image-cloud.yml'
 
 permissions:
   contents: read

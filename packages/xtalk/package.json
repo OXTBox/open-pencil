@@ -1,0 +1,26 @@
+{
+  "name": "@open-pencil/xtalk",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Runs xTalk scripts kept on layers: the language, translated to JavaScript, and a player that sends the page's scripts their game messages.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "imports": {
+    "#xtalk/*": "./src/*.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "bunx tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@open-pencil/scene-graph": "workspace:*",
+    "@open-pencil/std": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  }
+}

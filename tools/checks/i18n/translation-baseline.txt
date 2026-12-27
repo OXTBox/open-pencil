@@ -986,6 +986,7 @@ de:tools.zoom
 es:tools.zoom
 fr:tools.zoom
 it:automation.signInAccount
+it:script.tab
 it:tools.zoom
 pt-br:tools.zoom
 de:panels/pickers.iconRenderingPalette
@@ -999,7 +1000,9 @@ fr:panels/pickers.iconRenderingMonochrome
 fr:panels/pickers.iconRenderingPalette
 fr:panels/pickers.gradientRadial
 fr:panels/typography.axisGrade
+fr:script.tab
 pt-br:panels/pickers.gradientLinear
 pt-br:panels/pickers.gradientRadial
 pt-br:panels/pickers.gradientAngular
 pt-br:panels/pickers.fontSourceLocal
+pt-br:script.tab

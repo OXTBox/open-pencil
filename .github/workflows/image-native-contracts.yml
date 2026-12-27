@@ -1,12 +1,9 @@
 name: Build native contracts CI image
 
+# This fork runs only its tests automatically, so this starts by hand alone. Upstream also starts
+# it on pushes to master.
 on:
   workflow_dispatch:
-  push:
-    branches: [master]
-    paths:
-      - 'tools/ci/images/native-contracts/Dockerfile'
-      - '.github/workflows/image-native-contracts.yml'
 
 permissions:
   contents: read

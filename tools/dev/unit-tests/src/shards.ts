@@ -27,6 +27,7 @@ export const UNIT_TEST_GROUPS = {
     'packages/comark/tests',
     'packages/drawio/tests',
     'packages/mermaid/tests',
+    'packages/xtalk/tests',
     'packages/html-engine/tests',
     'packages/design-jsx/tests',
     'packages/dom-css/tests',

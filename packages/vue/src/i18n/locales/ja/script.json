@@ -1,0 +1,10 @@
+{
+  "tab": "スクリプト",
+  "scriptOf": "{layer} のスクリプト",
+  "play": "再生",
+  "addHandlers": "ゲームハンドラーを追加",
+  "severalSelected": "複数のレイヤーを選択中",
+  "severalSelectedHint": "レイヤーを1つ選択するとそのスクリプトを、選択を解除するとページのスクリプトを編集できます。",
+  "stopped": "{layer} のスクリプトで再生が停止しました: {error}",
+  "showScript": "スクリプトを表示"
+}

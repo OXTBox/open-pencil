@@ -58,6 +58,7 @@ import {
 } from '@/components/code-editor/markdown'
 import type { CodeEditorLanguage } from '@/components/code-editor/types'
 import { useCodeMirror } from '@/components/code-editor/useCodeMirror'
+import { xtalk } from '@/components/code-editor/xtalk'
 import { codeEditorTheme } from '@/theme/code/editor'
 
 const {
@@ -116,6 +117,7 @@ function languageExtensions(language: CodeEditorLanguage): Extension {
         override: completionNames ? [specMarkdownCompletion(completionNames)] : []
       })
     ]
+  if (language === 'xtalk') return xtalk()
   if (language === 'html-css' || language === 'vue') return html()
   return [
     javascript({ jsx: true, typescript: true }),

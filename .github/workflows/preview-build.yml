@@ -1,12 +1,9 @@
 name: Preview
 
+# This fork runs only its tests automatically, so this starts by hand alone. Upstream also starts
+# it on pull requests.
 on:
-  pull_request:
-    branches: [master]
-    paths-ignore:
-      - 'packages/docs/**'
-      - 'openspec/**'
-      - '*.md'
+  workflow_dispatch:
 
 concurrency:
   group: preview-${{ github.event.pull_request.number }}

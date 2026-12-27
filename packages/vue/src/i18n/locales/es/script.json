@@ -1,0 +1,10 @@
+{
+  "tab": "Guion",
+  "scriptOf": "Guion de {layer}",
+  "play": "Reproducir",
+  "addHandlers": "Añadir controladores de juego",
+  "severalSelected": "Varias capas seleccionadas",
+  "severalSelectedHint": "Selecciona una capa para editar su guion, o ninguna para el de la página.",
+  "stopped": "La reproducción se detuvo en el guion de {layer}: {error}",
+  "showScript": "Mostrar guion"
+}
