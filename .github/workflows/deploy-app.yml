@@ -1,10 +1,8 @@
 name: Deploy app
 
+# This fork runs only its tests automatically, so this starts by hand alone. Upstream also starts
+# it on version tags.
 on:
-  push:
-    tags:
-      - "v*"
-      - "!v*-*"
   workflow_dispatch:
 
 jobs:

@@ -1,10 +1,8 @@
 name: Build
 
+# This fork runs only its tests automatically, so this starts by hand alone. Upstream also starts
+# it on a nightly schedule and on version tags.
 on:
-  # Tonight's nightly of master, skipped when master has not moved since the last one
-  # (tools/release/release-packages/src/nightly).
-  schedule:
-    - cron: '17 3 * * *'
   workflow_dispatch:
     inputs:
       tag:
@@ -15,9 +13,6 @@ on:
         description: Build a nightly of master instead of a release.
         type: boolean
         default: false
-  push:
-    tags:
-      - 'v*'
 
 permissions:
   contents: read

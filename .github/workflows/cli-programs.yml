@@ -4,6 +4,8 @@ name: CLI programs
 # build.yml calls it with the tarballs every nightly and release packs, and pull requests that
 # change the build run it too. ci.yml already runs the Linux programs for every pull request, so a
 # pull request's run leaves them out.
+# This fork runs only its tests automatically, so this starts by hand or from build.yml alone.
+# Upstream also starts it on pull requests that change the build.
 on:
   workflow_call:
     inputs:
@@ -19,12 +21,6 @@ on:
         default: false
         type: boolean
   workflow_dispatch:
-  pull_request:
-    paths:
-      - .github/workflows/cli-programs.yml
-      - packages/cli/bin/compiled.js
-      - packages/core/src/runtime-assets/embed.ts
-      - tools/release/release-packages/src/cli-binary/**
 
 permissions:
   contents: read
